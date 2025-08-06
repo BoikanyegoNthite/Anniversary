@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anniversary Quotes</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #ffdde1, #ee9ca7);
+      color: #fff;
+      text-align: center;
+      padding: 50px;
+    }
+
+    h1 {
+      font-size: 36px;
+      margin-bottom: 40px;
+    }
+
+    #quote-box {
+      background: rgba(0, 0, 0, 0.3);
+      padding: 30px;
+      border-radius: 20px;
+      font-size: 24px;
+      max-width: 700px;
+      margin: 0 auto;
+      transition: opacity 1s ease-in-out;
+    }
+
+    audio {
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>💕 Our Special Anniversary Quotes 💕</h1>
+
+  <div id="quote-box">"Forever is a long time, but I wouldn't mind spending it by your side."</div>
+
+  <audio controls autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <script>
+    const quotes = [
+      '"Forever is a long time, but I wouldn\'t mind spending it by your side."',
+      '"I still fall for you every single day."',
+      '"You are my today and all of my tomorrows."',
+      '"Every love story is special, but ours is my favorite."',
+      '"Two years down, forever to go."',
+      '"You make my heart smile."',
+      '"With you, every moment is a memory worth keeping."',
+      '"We are each other’s home and adventure all at once."'
+    ];
+
+    let index = 0;
+    const quoteBox = document.getElementById('quote-box');
+
+    setInterval(() => {
+      quoteBox.style.opacity = 0;
+      setTimeout(() => {
+        index = (index + 1) % quotes.length;
+        quoteBox.textContent = quotes[index];
+        quoteBox.style.opacity = 1;
+      }, 1000);
+    }, 5000);
+  </script>
+
+</body>
+</html>

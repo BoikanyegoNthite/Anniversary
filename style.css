@@ -1,0 +1,35 @@
+.memories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.memory {
+  width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background-color: #fff;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.memory:hover {
+  transform: scale(1.03);
+}
+
+.memory img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.memory p {
+  padding: 10px 15px;
+  font-size: 16px;
+  color: #444;
+  font-family: 'Poppins', sans-serif;
+}
